@@ -3,7 +3,7 @@
 # Lo ejecuta launchd (~/Library/LaunchAgents/com.jimbernat.gasolineras.plist).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-API="https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
+API="https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/"
 UA="Mozilla/5.0 (gasolineras-app)"
 MAX=6
 tmp=$(mktemp)
